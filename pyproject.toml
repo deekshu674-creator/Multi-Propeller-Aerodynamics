@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multiprop-aero"
+version = "1.0.0"
+description = "2D azimuthal-radial BEMT with elliptic-integral Biot-Savart contracting skewed vortex-ring wakes and secant-trimmed Picard coupling for multi-propeller eVTOL/DEP arrays."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "M Sai Deekshit", email = "deekshu674@gmail.com"}
+]
+keywords = ["aerospace-engineering", "bemt", "vortex-wake", "multi-propeller", "evtol", "distributed-electric-propulsion"]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+
+[project.scripts]
+multiprop-aero = "multiprop_aero.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
