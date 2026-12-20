@@ -8,8 +8,8 @@ authors:
     email: "deekshu674@gmail.com"
     affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
     orcid: "https://orcid.org/0009-0009-6354-6872"
-repository-code: "https://github.com/m-sai-deekshit/Multi-Propeller-Aerodynamics"
-url: "https://github.com/m-sai-deekshit/Multi-Propeller-Aerodynamics"
+repository-code: "https://github.com/deekshu674-creator/Multi-Propeller-Aerodynamics"
+url: "https://github.com/deekshu674-creator/Multi-Propeller-Aerodynamics"
 abstract: >-
   An open-source mid-fidelity rotor aeromechanics framework coupling a vectorized
   2D azimuthal-radial Blade Element Momentum Theory (BEMT) disk solver with
@@ -38,5 +38,5 @@ preferred-citation:
   title: "Multi-Propeller-Aerodynamics: 2D BEMT and Elliptic-Integral Contracting Skewed Vortex-Ring Wake Solver for eVTOL/DEP Arrays"
   version: "1.0.0"
   year: 2026
-  url: "https://github.com/m-sai-deekshit/Multi-Propeller-Aerodynamics"
+  url: "https://github.com/deekshu674-creator/Multi-Propeller-Aerodynamics"
   license: MIT

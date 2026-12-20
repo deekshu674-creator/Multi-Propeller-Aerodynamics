@@ -36,7 +36,7 @@ flowchart LR
 ## Installation & Quick Start
 
 ```bash
-git clone https://github.com/m-sai-deekshit/Multi-Propeller-Aerodynamics.git
+git clone https://github.com/deekshu674-creator/Multi-Propeller-Aerodynamics.git
 cd Multi-Propeller-Aerodynamics
 pip install -e ".[dev]"
 
@@ -81,7 +81,7 @@ Generated directly by `multiprop-aero --output-dir results`:
 If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
 - **APA Citation:**  
-  Deekshit, M. S. (2026). *Multi-Propeller-Aerodynamics: 2D BEMT and Elliptic-Integral Contracting Skewed Vortex-Ring Wake Solver for eVTOL/DEP Arrays* (Version 1.0.0) [Computer software]. GitHub. https://github.com/m-sai-deekshit/Multi-Propeller-Aerodynamics (ORCID: https://orcid.org/0009-0009-6354-6872)
+  Deekshit, M. S. (2026). *Multi-Propeller-Aerodynamics: 2D BEMT and Elliptic-Integral Contracting Skewed Vortex-Ring Wake Solver for eVTOL/DEP Arrays* (Version 1.0.0) [Computer software]. GitHub. https://github.com/deekshu674-creator/Multi-Propeller-Aerodynamics (ORCID: https://orcid.org/0009-0009-6354-6872)
 
 - **BibTeX:**
 ```bibtex
@@ -90,7 +90,7 @@ If you use this software in academic research, engineering analysis, publication
   title   = {{Multi-Propeller-Aerodynamics}: 2D {BEMT} and Elliptic-Integral Contracting Skewed Vortex-Ring Wake Solver for {eVTOL/DEP} Arrays},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/m-sai-deekshit/Multi-Propeller-Aerodynamics},
+  url     = {https://github.com/deekshu674-creator/Multi-Propeller-Aerodynamics},
   orcid   = {https://orcid.org/0009-0009-6354-6872},
   license = {MIT}
 }
