@@ -1,9 +1,9 @@
 {
   "title": "Multi-Propeller-Aerodynamics: 2D BEMT and Elliptic-Integral Contracting Skewed Vortex-Ring Wake Solver for eVTOL/DEP Arrays",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-12-14",
-  "license": "MIT",
+  "version": "1.0.1",
+  "publication_date": "2026-12-23",
+  "license": "mit",
   "description": "Vectorized 2D azimuthal-radial BEMT solver coupled with complete elliptic-integral Biot-Savart contracting skewed vortex-ring wakes, damped Picard multi-rotor interaction, and secant collective-pitch thrust re-trim.",
   "creators": [
     {
